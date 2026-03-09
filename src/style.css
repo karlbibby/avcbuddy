@@ -1,0 +1,9 @@
+/* AVC Buddy - Global Styles */
+/* Most styles are in App.vue to keep everything in one place */
+
+:root {
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
